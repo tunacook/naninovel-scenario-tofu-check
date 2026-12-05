@@ -27,7 +27,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vercel/ncc": "^0.45.0",
     "eslint": "^10.16.0",
     "globals": "^17.14.0",
